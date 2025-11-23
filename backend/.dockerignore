@@ -1,0 +1,10 @@
+.git
+.gitignore
+README.md
+.env
+.env.*
+*.md
+.vscode
+.idea
+*.swp
+*.swo
